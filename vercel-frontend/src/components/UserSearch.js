@@ -86,7 +86,7 @@ function UserSearch() {
       {!loading && users.length > 0 && (
         <>
           <p>
-            Found {totalRows} users across {totalPages} pages. Page {currentPage}.
+            Found {totalRows} agents across {totalPages} pages. Page {currentPage}.
           </p>
           <table border="1" cellPadding="8">
             <thead>
